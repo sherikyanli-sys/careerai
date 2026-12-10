@@ -1,0 +1,7 @@
+test_flow (test_app.Tests.test_flow) ... ok
+test_validation (test_app.Tests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.046s
+
+OK

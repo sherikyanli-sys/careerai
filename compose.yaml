@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports: ['127.0.0.1:8000:8000']
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+    volumes: [career_data:/data]
+volumes:
+  career_data:
